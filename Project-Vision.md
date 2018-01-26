@@ -4,7 +4,7 @@ _Goals_
 * To create a multilingual platform to collect and share experiences of medical students 
 * To create a unified list of medical terms (keywords) in English with translations to other languages
 * To create a search engine based on keywords 
-* To engage users in the platform expansion (crowdsourcing?),
+* To engage users in the platform expansion (One such idea is crowd-sourcing)
 * To organise collected data to improve learning experience
 
 _Problem statement_
@@ -14,6 +14,6 @@ The project is concentrated on building a higher level of an existing platform, 
 The higher level platform should be designed for open access to chosen learning events by people from different countries, which requires translation tools. The platform should provide a searching engine and be convenient for learning purposes.
 
 _Challenges_
-* anonymity & security of the data
-* automatic or crowdsourcing translation of the learning events
-* connection to sustainability
+* To ensure anonymity & security of user data
+* To incorporate automated translation of learning events
+* To ensure sustainability in the development and use of the platform
