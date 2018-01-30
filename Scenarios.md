@@ -10,9 +10,11 @@ She uses the "system of interest" to get useful information and advices from exp
 
 
 # Scenario Name: Doctor Ricoh Facing a Problem
+Doctor Ricoh facing a new patient with very specific medical background. He doesn't know if conventional medical procedures can be applied to his patient. He has some guesses, but he needs to know if others had the same case before to learn from other patient's experience. 
 ### Needs
-blabla needs
+* Sharing Experience with others 
+* Receiving feedback from others
 ### Feature
-blabalbalba feature
+* Collective Diagnosis part of system
 ### Behavior
-blabkajsblkajfkljd behavior
+He describes the situation to the system. The system asks for feedback from relevant users.
