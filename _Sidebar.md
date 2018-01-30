@@ -4,5 +4,6 @@
   * [Scenarios](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios)
     * [Scenarios - Medical Translator](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Medical-Translator)
     * [Scenarios - Hospital](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios)
+    * [Scenarios - Patient](https://github.com/rahafrouz/SLIPPS/wiki/Tertiary-Persona---Patient-Scenario)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
   * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
