@@ -21,10 +21,10 @@ He describes the situation to the system. The system asks for feedback from rele
 
 # Scenario Name: Maria Taakkoo at Internship (2)
 ### Scenario Definition
-One day of her internship one of the patients had an unexpected reaction to anesthesia and everyone was shocked. They find out the problem with other doctors and nurses. She wanted to share her experience about this situation to help other who might face same issues.
+One day of her internship one of the patients had an unexpected reaction to anesthesia and everyone was shocked. They find out the problem with other doctors and nurses. She wanted to share her experience about this situation to help other who might face same issues. She tries to find an effective way to share her experience on the internet. 
 ### Needs
 * Sharing experience with others 
 ### Feature
-* Sharing part of system
+* Sharing part of platform
 ### Behavior
-She tries to find an effective way to share her experience on the internet.  She writes a description about the problem they faced and adds some pictures (or/and video).
+She writes a description about the problem they faced and adds some pictures (or/and video).
