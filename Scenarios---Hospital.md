@@ -18,3 +18,13 @@ Doctor Ricoh facing a new patient with very specific medical background. He does
 * Collective Diagnosis part of system
 ### Behavior
 He describes the situation to the system. The system asks for feedback from relevant users.
+
+# Scenario Name: Maria Taakkoo at Internship (2)
+### Scenario Definition
+One day of her internship one of the patients had an unexpected reaction to anesthesia and everyone was shocked. They find out the problem with other doctors and nurses. She wanted to share her experience about this situation to help other who might face same issues.
+### Needs
+* Sharing experience with others 
+### Feature
+* Sharing part of system
+### Behavior
+She tries to find an effective way to share her experience on the internet.  She writes a description about the problem they faced and adds some pictures (or/and video).
