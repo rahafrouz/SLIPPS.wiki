@@ -1,7 +1,7 @@
 * [Home](https://github.com/rahafrouz/SLIPPS/wiki)
 * [Team Members and Roles](https://github.com/rahafrouz/SLIPPS/wiki/Team-Members-and-Roles)
 * [Personas](https://github.com/rahafrouz/SLIPPS/wiki/Personas)
-  * [Medical Translator](https://raw.githubusercontent.com/wiki/rahafrouz/SLIPPS/files/personas/medical-translator-david.pdf)
+  * [Personas - Medical Translator](https://raw.githubusercontent.com/wiki/rahafrouz/SLIPPS/files/personas/medical-translator-david.pdf)
   * [Personas - Patient](https://drive.google.com/file/d/1Bt4GvwTsKospJwLU3WtI_CKSJS_XAYb2/view?usp=sharing)
   * [Personas - Medical Doctor](https://github.com/rahafrouz/SLIPPS/blob/master/persona-roberto-doctor.pdf)
   * [Personas - Medical Student](https://github.com/rahafrouz/SLIPPS/blob/master/persona-maria-student.pdf)
