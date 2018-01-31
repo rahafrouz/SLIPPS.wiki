@@ -1,7 +1,7 @@
 * [Home](https://github.com/rahafrouz/SLIPPS/wiki)
 * [Team Members and Roles](https://github.com/rahafrouz/SLIPPS/wiki/Team-Members-and-Roles)
 * [Personas](https://github.com/rahafrouz/SLIPPS/wiki/Personas)
-  * [Medical Translator](https://raw.githubusercontent.com/wiki/rahafrouz/SLIPPS/files/personas/Medical-Translator---David-Bonjour.pdf)
+  * [Medical Translator](https://raw.githubusercontent.com/wiki/rahafrouz/SLIPPS/files/personas/medical-translator-david.pdf)
   * [Personas - Patient](https://drive.google.com/file/d/1Bt4GvwTsKospJwLU3WtI_CKSJS_XAYb2/view?usp=sharing)
 * [Scenarios](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios)
   * [Scenarios - Medical Translator](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Medical-Translator)
