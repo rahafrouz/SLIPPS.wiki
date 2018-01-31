@@ -1,7 +1,8 @@
 * [Home](https://github.com/rahafrouz/SLIPPS/wiki)
 * [Team Members and Roles](https://github.com/rahafrouz/SLIPPS/wiki/Team-Members-and-Roles)
 * [Personas]
-  * [Medical Translator](files/Medical Translator - David Bonjour.pdf "Medical Translator - David Bonjour PDF")
+  * [Personas - Medical Translator](files/Medical Translator - David Bonjour.pdf "Medical Translator - David Bonjour PDF")
+  * [Personas - Patient](https://drive.google.com/file/d/1Bt4GvwTsKospJwLU3WtI_CKSJS_XAYb2/view?usp=sharing)
 * [Scenarios](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios)
   * [Scenarios - Medical Translator](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Medical-Translator)
   * [Scenarios - Hospital](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Hospital)
