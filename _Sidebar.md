@@ -1,5 +1,6 @@
 * [Home](https://github.com/rahafrouz/SLIPPS/wiki)
 * [Team Members and Roles](https://github.com/rahafrouz/SLIPPS/wiki/Team-Members-and-Roles)
+* [Project Vision](https://github.com/rahafrouz/SLIPPS/wiki/Project-Vision)
 * [Project Stakeholders](https://github.com/rahafrouz/SLIPPS/wiki/Project-Stakeholders)
 * [Personas](https://github.com/rahafrouz/SLIPPS/wiki/Personas)
   * [Personas - Medical Translator](https://github.com/rahafrouz/SLIPPS/blob/master/personas/persona-david-medical-translator.pdf)
