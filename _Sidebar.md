@@ -15,3 +15,5 @@
 * [JourneyMaps](https://github.com/rahafrouz/SLIPPS/blob/master/JourneyMaps/slipps-journey-maps.jpg)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
   * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
+* Designs
+  * [Mockup v1.0](link)
