@@ -16,5 +16,5 @@
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
   * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
 * Designs
-  * [Paper Mockup Reflection]()
+  * [Paper Mockup Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Paper-mockups-reflection-14.02.18)
   * [Mockup v1.0](https://github.com/rahafrouz/SLIPPS/wiki/Mockups-v1.0)
