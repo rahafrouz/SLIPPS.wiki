@@ -5,6 +5,7 @@
   * medical professors
   * medical researchers
   * doctors
+  * governmental healthcare organizations
 ### 2. Secondary stakeholders
   * medical translators
   * nurse
