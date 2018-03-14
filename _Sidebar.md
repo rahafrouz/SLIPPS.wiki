@@ -13,6 +13,7 @@
   * [Scenarios - Patient](https://github.com/rahafrouz/SLIPPS/wiki/Tertiary-Persona---Patient-Scenario)
 * [Requirements Specification](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Software%20Requirements%20Specification.docx)
 * [JourneyMaps](https://github.com/rahafrouz/SLIPPS/blob/master/JourneyMaps/slipps-journey-maps.jpg)
+* [Project Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
   * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
 * Designs
