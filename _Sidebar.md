@@ -12,8 +12,7 @@
   * [Scenarios - Hospital](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Hospital)
   * [Scenarios - Patient](https://github.com/rahafrouz/SLIPPS/wiki/Tertiary-Persona---Patient-Scenario)
 * [Requirements Specification](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Software%20Requirements%20Specification.docx)
-* [Terms of Use]
-(https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Terms%20of%20Use%20Document.docx)
+* [Terms of Use](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Terms%20of%20Use%20Document.docx)
 * [JourneyMaps](https://github.com/rahafrouz/SLIPPS/blob/master/JourneyMaps/slipps-journey-maps.jpg)
 * [Project Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
