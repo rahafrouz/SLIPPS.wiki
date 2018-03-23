@@ -13,7 +13,7 @@
   * [Scenarios - Patient](https://github.com/rahafrouz/SLIPPS/wiki/Tertiary-Persona---Patient-Scenario)
 * [Requirements Specification](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Software%20Requirements%20Specification.docx)
 * [Supporting Documentation](https://github.com/rahafrouz/SLIPPS/tree/master/requirements)
-  * [Terms of Use](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Terms%20of%20Use%20Document.docx)
+  * [Terms of Use](https://github.com/rahafrouz/SLIPPS/wiki/Terms-of-Use)
   * [Pre-downloading Questionnaire](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Pre-downloading%20Questionnaire.docx)
 * [JourneyMaps](https://github.com/rahafrouz/SLIPPS/blob/master/JourneyMaps/slipps-journey-maps.jpg)
 * [Project Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
