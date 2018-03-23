@@ -11,7 +11,7 @@
   * [Scenarios - Medical Translator](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Medical-Translator)
   * [Scenarios - Hospital](https://github.com/rahafrouz/SLIPPS/wiki/Scenarios---Hospital)
   * [Scenarios - Patient](https://github.com/rahafrouz/SLIPPS/wiki/Tertiary-Persona---Patient-Scenario)
-* [Requirements Specification](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Software%20Requirements%20Specification.docx)
+* [Requirements Specification](https://github.com/rahafrouz/SLIPPS/tree/master/requirements)
 * [Supporting Documentation](https://github.com/rahafrouz/SLIPPS/tree/master/requirements)
   * [Terms of Use](https://github.com/rahafrouz/SLIPPS/wiki/Terms-of-Use)
   * [Pre-downloading Questionnaire](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Pre-downloading%20Questionnaire.docx)
