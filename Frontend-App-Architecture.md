@@ -5,8 +5,10 @@ File: index.js
 Imports: agent.js, store.js, ./components/*
 
 Renders routes pointing to their associated components:
-`<Provider store={store}>
-    <Router history={history}>
+`
+
+    <Provider store={store}>
+      <Router history={history}>
         <div className="App">
           <Switch>
             <Route exact path="/" component={App} />
@@ -21,5 +23,4 @@ Renders routes pointing to their associated components:
           </Switch>
         </div>
       </Router>
-
-  </Provider>`
+    </Provider>
