@@ -24,5 +24,5 @@
   * [Paper Mockup Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Paper-mockups-reflection-14.02.18)
   * [Mockup v1.0](https://github.com/rahafrouz/SLIPPS/wiki/Mockups-v1.0)
   * [Group Testing 28.03 Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Group-Testing-28.03-Reflection)
-* Technical
+* [Technical Overview](https://github.com/rahafrouz/SLIPPS/wiki/Technical-Overview)
   * [Frontend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/Frontend-App-Architecture)
