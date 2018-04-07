@@ -1,12 +1,11 @@
 # React-Redux App Architecture
-This is structure using reference from: [gothinkster example](https://github.com/gothinkster/react-redux-realworld-example-app)
+This structure uses reference from: [gothinkster example](https://github.com/gothinkster/react-redux-realworld-example-app)
 ## Entry Point
 File: index.js
 Imports: agent.js, store.js, ./components/*
 
 Renders routes pointing to their associated components:
-`
-
+```jsx
     <Provider store={store}>
       <Router history={history}>
         <div className="App">
@@ -24,3 +23,24 @@ Renders routes pointing to their associated components:
         </div>
       </Router>
     </Provider>
+```
+
+## Agent
+* **File**: agent.js
+* **Purpose**: manage requests to api server.
+* **Usage**: Exports an object where each key is a "service" and a service has methods that internally run a request: _`> GET, PUT, POST, DELETE`_
+
+For example, Auth:
+```jsx
+const Auth = {
+  current: () =>
+    requests.get('/user'),
+  login: (email, password) =>
+    requests.post('/users/login', { user: { email, password } }),
+  register: (username, email, password) =>
+    requests.post('/users', { user: { username, email, password } }),
+  save: user =>
+    requests.put('/user', { user })
+};
+```
+
