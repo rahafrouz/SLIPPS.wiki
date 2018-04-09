@@ -1,9 +1,9 @@
-# System Structure
+## System Structure
 System is structured into 2 parts: frontend and backend
-### Frontend Server: 
+### Frontend: 
 * React/Redux: detail description can be found [here](https://github.com/rahafrouz/SLIPPS/wiki/Frontend-App-Architecture)
 
-### Backend Server:
+### Backend:
 An api server is built to serve requests from frontend server, backboned by PostgreSQL as database management and ElasticSearch for indexing and searching. 
 * Language: Python in combination with the following libs/frameworks
   * [Django-admin](https://docs.djangoproject.com/en/2.0/ref/contrib/admin/)
