@@ -12,4 +12,4 @@ An api server is built to serve requests from frontend server, backboned by Post
     * Django REST framework is a powerful and flexible toolkit for building Web APIs.
   * [elasticsearch-dsl](http://elasticsearch-dsl.readthedocs.io/en/latest/search_dsl.html)
     * Elasticsearch DSL  is a high-level library whose aim is to help with writing and running queries against Elasticsearch. It is built on top of the official low-level client (elasticsearch-py).
-* More details on how to develop can be found here: [SLIPPS Backend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/SLIPPS-Backend-App-Architecture)
+* More details on how to develop can be found [here](https://github.com/rahafrouz/SLIPPS/wiki/SLIPPS-Backend-App-Architecture)
