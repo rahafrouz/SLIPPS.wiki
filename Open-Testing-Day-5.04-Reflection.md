@@ -28,7 +28,7 @@ Having completed the testing activities, the group gathered to collect all the n
 ### Optional changes
 * Recognize parts of keywords
 * Automatically correct misspelling
-### Discrarded feedback
+### Discrarded feedbacks
 No discarded feedbacks, because search is the main functionality and focus of the system
 
 
@@ -51,5 +51,5 @@ No discarded feedbacks, because search is the main functionality and focus of th
 * Countries should not be mentioned for confidentiality reasons
 ### Optional changes
 No optional changes
-### Discrarded feedback
+### Discrarded feedbacks
 Text column in detail and list of results should be narrowed down - we perform other design solutions to increase readability of the results page
