@@ -65,11 +65,9 @@ GET: "/api/advanced-search?"
  &language = lang_code
  &category = category_param
  &daterange = from_year, to_year
- &keywords = {
-   'AND': ['kw1', 'kw2'],
-   'OR': ['kw3', kw4]
- },
- &per_page=10,
+ &keywords_and = kw1,kw2
+ &keywords_or = kw3,kw4
+ &per_page=10
  &page=1
 ```
 * Examples:
