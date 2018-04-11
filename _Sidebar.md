@@ -28,3 +28,4 @@
 * [Technical Overview](https://github.com/rahafrouz/SLIPPS/wiki/Technical-Overview)
   * [Frontend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/Frontend-App-Architecture)
   * [Backend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/SLIPPS-Backend-App-Architecture)
+  * [APIs](https://github.com/rahafrouz/SLIPPS/wiki/APIs)
