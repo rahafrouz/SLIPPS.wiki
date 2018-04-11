@@ -59,7 +59,8 @@ A single search by keyword only (e.g search box in homepage)
 ```
 #### 2. Advanced search
 GET: "/api/advanced-search?"
-# Filter request format
+* Filter request format
+```python
  country = 'country_code'
  language = 'lang_code'
  category = 'category'
@@ -68,6 +69,8 @@ GET: "/api/advanced-search?"
    'AND': ['kw1', 'kw2'],
    'OR': ['kw3', kw4]
  }
+```
+
 
 ### Authentication APIs
 
