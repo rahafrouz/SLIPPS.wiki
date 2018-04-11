@@ -57,7 +57,17 @@ A single search by keyword only (e.g search box in homepage)
 }
 
 ```
-#### 2. Simple search
+#### 2. Advanced search
+GET: "/api/advanced-search?"
+# Filter request format
+ country = 'country_code'
+ language = 'lang_code'
+ category = 'category'
+ daterange = [from_year, to_year]
+ keywords = {
+   'AND': ['kw1', 'kw2'],
+   'OR': ['kw3', kw4]
+ }
 
 ### Authentication APIs
 
