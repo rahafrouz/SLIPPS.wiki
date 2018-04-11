@@ -2,7 +2,7 @@
 All api urls start with $API_ROOT, in the format: `${API_ROOT}/${url}?param=${param_value}`
 
 ### Search APIs
-1. Simple search
+#### 1. Simple search
 A single search by keyword only (e.g search box in homepage)
 * Request: _search?kw=your_keyword_
 * Response: json
@@ -57,6 +57,7 @@ A single search by keyword only (e.g search box in homepage)
 }
 
 ```
+#### 2. Simple search
 
 ### Authentication APIs
 
