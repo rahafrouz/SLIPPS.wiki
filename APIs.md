@@ -61,16 +61,31 @@ A single search by keyword only (e.g search box in homepage)
 GET: "/api/advanced-search?"
 * Filter request format
 ```python
- country = 'country_code'
- language = 'lang_code'
- category = 'category'
- daterange = [from_year, to_year]
- keywords = {
+ &country = country_code
+ &language = lang_code
+ &category = category_param
+ &daterange = from_year, to_year
+ &keywords = {
    'AND': ['kw1', 'kw2'],
    'OR': ['kw3', kw4]
- }
+ },
+ &per_page=10,
+ &page=1
 ```
-
+* Examples:
+```javascript
+// 1. with country
+http://localhost:8000/api/advanced-search?country=fi
+// 2. with language and country
+http://localhost:8000/api/advanced-search?country=fi&language=en
+// 3. with from_year only
+http://localhost:8000/api/advanced-search?daterange=2018,
+// 4. with to_year only
+http://localhost:8000/api/advanced-search?daterange=,2018
+// 5. with from_year and to_year only
+http://localhost:8000/api/advanced-search?daterange=2017,2018
+```
+* **_NOTE_** Only include in the url if parameter has value.
 
 ### Authentication APIs
 
