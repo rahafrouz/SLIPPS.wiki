@@ -29,3 +29,4 @@
   * [Frontend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/Frontend-App-Architecture)
   * [Backend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/SLIPPS-Backend-App-Architecture)
   * [APIs](https://github.com/rahafrouz/SLIPPS/wiki/APIs)
+* [Weekly Reports Link](https://drive.google.com/drive/folders/1Bv842aSHbiABZRsHi03BwZKEothZUaJe?usp=sharing)
