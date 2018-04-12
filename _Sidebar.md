@@ -20,15 +20,19 @@
 * [Project Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
   * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
-* Designs
+* Design v.1
   * [Paper Mockup Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Paper-mockups-reflection-14.02.18)
   * [Mockup v1.0](https://github.com/rahafrouz/SLIPPS/wiki/Mockups-v1.0)
-  * [Group Testing 28.03 Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Group-Testing-28.03-Reflection)
-  * [Open Testing 5.04 Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Open-Testing-Day-5.04-Reflection)
 * [Technical Overview](https://github.com/rahafrouz/SLIPPS/wiki/Technical-Overview)
   * [Frontend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/Frontend-App-Architecture)
   * [Backend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/SLIPPS-Backend-App-Architecture)
   * [APIs](https://github.com/rahafrouz/SLIPPS/wiki/APIs)
+* Open Testing
+  * [Testing Plan for Final Version of the System](https://docs.google.com/document/d/1Dm1COeHTc8ue49ZRSE_6RJnQJreksUvU6R8gS0yF7d4/edit?usp=sharing)
+  * [Post-testing questionnaire](https://docs.google.com/forms/d/1CMVf6YQ5KZ8T6mjSO1y8-QNJeYerNgrqnnwQFdMy-tk/edit?usp=sharing)
+  * [Testing Tasks for Users](https://drive.google.com/file/d/1fClUqME5-arpjaOThrlJehroutLyDUcT/view?usp=sharing)
+  * [Group Testing 28.03 Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Group-Testing-28.03-Reflection)
+  * [Open Testing 5.04 Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Open-Testing-Day-5.04-Reflection)
 * [Weekly Reports Link](https://drive.google.com/drive/folders/1Bv842aSHbiABZRsHi03BwZKEothZUaJe?usp=sharing)
 * Presentations
   * [Intermediate Project Presentation](https://docs.google.com/presentation/d/1-rb64y2tNzRYuX_s_sOlFUgmzcIWqA9unrVq9gd3fDQ/edit?usp=sharing)
