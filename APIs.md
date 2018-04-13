@@ -86,6 +86,21 @@ http://localhost:8000/api/advanced-search?daterange=2017,2018
 * **_NOTE_** Only include in the url if parameter has value.
 
 ### Authentication APIs
+<Here I use localhost as example api_root>
+1. Create account
+
+`POST http://localhost:8000/api/users/`
+
+2. Update account data
+
+`PUT http://localhost:8000/api/users/{user_id}/`
+* **_NOTE_** Don't include email in update, we don't support email changed now.
+
+3. Change password
+
+`POST http://localhost:8000/api/users/{user_id}/set_password/`
+
+4. Activate user
 
 ### Document APIs
 
