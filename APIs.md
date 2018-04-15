@@ -87,20 +87,53 @@ http://localhost:8000/api/advanced-search?daterange=2017,2018
 
 ### Authentication APIs
 <Here I use localhost as example api_root>
-1. Create account
 
-`POST http://localhost:8000/api/users/`
+1. Register account: `POST http://localhost:8000/api/users/`
 
-2. Update account data
+2. Update account data: `PUT http://localhost:8000/api/users/{user_id}/`
 
-`PUT http://localhost:8000/api/users/{user_id}/`
 * **_NOTE_** Don't include email in update, we don't support email changed now.
 
-3. Change password
+3. Activate user
+To verify email and activate user.
+TBD.
 
-`POST http://localhost:8000/api/users/{user_id}/set_password/`
+4. Change password: `POST http://localhost:8000/api/users/{user_id}/set_password/`
+TBD.
 
-4. Activate user
+5. Forget and reset password:
+TBD.
+
+6. Delete/Deactivate account
+TBD. 
+
+7. Login
+```json
+POST 'http://localhost:8000/api/auth/login/'
+Response:
+{
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo5LCJ1c2VybmFtZSI6ImFuQG1haWwudm4iLCJleHAiOjE1MjM3ODQzMTcsImVtYWlsIjoiYW5AbWFpbC52biJ9.ED3cI06jS2sR2REyDIw7JHM7Rik8DFf8KAIIepKbvLs",
+    "user": {
+        "pk": 9,
+        "username": "an@mail.vn",
+        "email": "an@mail.vn",
+        "first_name": "a new",
+        "last_name": "b c"
+    }
+}
+```
+* **_NOTE_** We use JWT as token authentication mechanism.
+Authenticated request need to include "Authorization" header
+```html
+Authorization: JWT <token>
+```
+8. _Logout_(Authenticated)
+POST `http://localhost:8000/api/auth/logout/`
 
 ### Document APIs
+1. Upload CSV
+TBD.
+
+2. Download PDF
+TBD.
 
