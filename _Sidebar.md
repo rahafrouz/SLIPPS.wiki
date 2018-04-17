@@ -18,7 +18,7 @@
   * [Content samples](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Learning%20(events)%20examples.docx)
   * [About Page](https://github.com/rahafrouz/SLIPPS/wiki/About-Page)
 * [JourneyMaps](https://github.com/rahafrouz/SLIPPS/blob/master/JourneyMaps/slipps-journey-maps.jpg)
-* [Project Timeline]
+* Project Timeline
   * [Architecture Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
   * [Retrospective Timeline](https://github.com/rahafrouz/SLIPPS/blob/master/Final%20Timeline.jpg)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
