@@ -1,9 +1,4 @@
-SLIPPS is a platform for sharing learning experiences. The system has a function of a search engine, which helps users discover learning events. The primary source of these
-experiences are medical students` practice. They fill in questionnaires upon completion of
-university practical tasks. The questionnaires are reviewed and uploaded to the
-system. These uploaded experiences are stored in the system as learning events.
-The platform also allows other registered users to upload new
-learning events and search for them by multiple criteria.
+SLIPPS (Shared LearnIng from Practice to improve Patient Safety) is a platform developed to improve patient safety by enabling students and professionals in healthcare to share learning experiences. It is a part of an Erasmus+ funded Patient Safety project with the same name. The platform supports basic functionality of a search engine allowing users to discover various cases with the help of medical terms identified as ‘keywords’. The primary source of these experiences are the practices conducted by healthcare students. Upon completion of practical tasks, students fill in questionnaires about their experience as part of a survey. This survey is then reviewed and uploaded to the platform. These uploaded experiences are stored in the system as learning events. Users can register to upload new learning events and search for them by various criteria. This platform is developed to allow users to share their own experiences in an effort to develop a virtual learning center which can become a source of information intended to provide patient safety across borders.
 
 The current website is developed by a group of [PERCCOM](http://perccom.univ-lorraine.fr/) students during their course at Lappeenranta University of Technology, Finland. 
 More information on the SLIPPS project is available [here](https://www.slipps.eu/).
