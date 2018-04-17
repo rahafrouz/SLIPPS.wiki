@@ -88,7 +88,7 @@ http://localhost:8000/api/advanced-search?daterange=2017,2018
 ### Authentication APIs
 <Here I use localhost as example api_root>
 
-1. Register account: `POST http://localhost:8000/api/users/`
+1. Register account: `POST http://localhost:8000/api/users/register`
 
 2. Update account data: `PUT http://localhost:8000/api/users/{user_id}/`
 
@@ -130,9 +130,15 @@ Authorization: JWT <token>
 8. _Logout_(Authenticated)
 POST `http://localhost:8000/api/auth/logout/`
 
+### Event APIs
+1. Get event detail
+
+`GET localhost:8000/api/event/1?format=json`
+
 ### Document APIs
 1. Upload CSV
-TBD.
+
+`POST localhost:8000/api/users/upload/<filename>`
 
 2. Download PDF
 TBD.
