@@ -135,6 +135,37 @@ POST `http://localhost:8000/api/auth/logout/`
 
 `GET localhost:8000/api/event/1?format=json`
 
+```json
+{
+    "event": {
+        "id": 1,
+        "title": "ANSWER_A_EVENT_DESCRIPTION 1...",
+        "short_desc": "1 - This is a short version of description to display...",
+        "created_at": "2018-03-25T08:10:38.341564Z",
+        "description": "",
+        "why_relevant": "ANSWER_B_WHY_RELEVANT 1",
+        "country": {
+            "id": 75,
+            "code": "FI",
+            "name": "Finland",
+            "created_at": "2018-03-24T16:10:38.341564Z",
+            "deleted_at": null
+        },
+        "language": {
+            "id": 40,
+            "code_2": "en",
+            "code_3": "eng",
+            "name": "English",
+            "created_at": "2018-03-24T15:36:05.216331Z",
+            "deleted_at": null
+        },
+        "event_details": []
+    }
+}
+```
+
+* **_NOTE_** For anonymous user, event_details and description is excluded
+
 ### Document APIs
 1. Upload CSV
 
