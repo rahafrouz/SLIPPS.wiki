@@ -12,6 +12,8 @@
   * healthcare institutions
   * faculty of medicine of university
   * governmental healthcare organizations
-### 3. Thirdly stakeholders
+### 3. Tertiary stakeholders
   * healthcare equipment producing company
   * patients
+
+![Stakeholder Analysis Matrix]((https://github.com/rahafrouz/SLIPPS/blob/master/requirements/SLIPPS%20Stakeholder%20Analysis%20Matrix.pdf))
