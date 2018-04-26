@@ -1,4 +1,5 @@
-[Stakeholder Analysis Matrix](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/SLIPPS%20Stakeholder%20Analysis%20Matrix.pdf)
+## [Stakeholder Analysis Matrix](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/SLIPPS%20Stakeholder%20Analysis%20Matrix.pdf)
+## Stakeholder classification
 ### 1. Primary stakeholders
   * SLIPPS
   * LERT
