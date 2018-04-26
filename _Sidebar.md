@@ -27,7 +27,7 @@
 * Design v.1
   * [Paper Mockup Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Paper-mockups-reflection-14.02.18)
   * [Mockup v1.0](https://github.com/rahafrouz/SLIPPS/wiki/Mockups-v1.0)
-* [Technical Overview]
+* Technical Overview
   * [Frontend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/Frontend-App-Architecture)
   * [Backend App Architecture](https://github.com/rahafrouz/SLIPPS/wiki/SLIPPS-Backend-App-Architecture)
   * [APIs](https://github.com/rahafrouz/SLIPPS/wiki/APIs)
