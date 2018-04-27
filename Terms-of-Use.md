@@ -1,5 +1,3 @@
-**Terms of use - Uploading**
-***
 #### General Terms of Use
 * Registration on the website is necessary to view full details of search, upload and download learning events as well as save events which interest me for further reference.
 * Users without an account will have access to a limited information concerning the search results and cannot upload or download learning events, neither save them for further reference.
