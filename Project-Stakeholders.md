@@ -8,7 +8,6 @@
   * medical researchers
   * doctors
 ### 2. Secondary stakeholders
-  * medical translators
   * nurse
   * hospital
   * healthcare institutions
