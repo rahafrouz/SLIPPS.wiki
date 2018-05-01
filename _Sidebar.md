@@ -13,11 +13,11 @@
   * [Scenarios - Patient](https://github.com/rahafrouz/SLIPPS/wiki/Tertiary-Persona---Patient-Scenario)
 * [Storyboard](https://www.storyboardthat.com/storyboards/rahafrouz/hospital?utm_source=Storyboard%20That%20Website&utm_medium=email&utm_campaign=site-storyboard-created-a)
 * [JourneyMaps](https://github.com/rahafrouz/SLIPPS/blob/master/docs/JourneyMaps/slipps-journey-maps.jpg)
-* [Requirements Specification](https://github.com/rahafrouz/SLIPPS/tree/master/docs/requirements)
+* [Requirements Specification](https://github.com/rahafrouz/SLIPPS/tree/master/docs/Requirements)
 * [Supporting Documentation](https://github.com/rahafrouz/SLIPPS/tree/master/docs/Requirements)
   * [Terms of Use](https://github.com/rahafrouz/SLIPPS/wiki/Terms-of-Use)
   * [Pre-downloading Questionnaire](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Requirements/Pre-downloading%20Questionnaire.docx)
-  * [Content samples](https://github.com/rahafrouz/SLIPPS/blob/master/requirements/Learning%20(events)%20examples.docx)
+  * [Content samples](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Requirements/Learning%20(events)%20examples.docx)
   * [About Page](https://github.com/rahafrouz/SLIPPS/wiki/About-Page)
 * Project Timeline
   * [Architecture Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
