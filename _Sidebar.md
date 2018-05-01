@@ -21,7 +21,7 @@
   * [About Page](https://github.com/rahafrouz/SLIPPS/wiki/About-Page)
 * Project Timeline
   * [Architecture Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
-  * [Retrospective Timeline](https://github.com/rahafrouz/SLIPPS/blob/master/Final%20Timeline.jpg)
+  * [Retrospective Timeline](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Final%20Timeline.jpg)
 * Design v.1
   * [Paper Mockup Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Paper-mockups-reflection-14.02.18)
   * [Mockup v1.0](https://github.com/rahafrouz/SLIPPS/wiki/Mockups-v1.0)
