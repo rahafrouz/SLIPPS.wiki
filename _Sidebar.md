@@ -22,8 +22,6 @@
 * Project Timeline
   * [Architecture Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
   * [Retrospective Timeline](https://github.com/rahafrouz/SLIPPS/blob/master/Final%20Timeline.jpg)
-* [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
-  * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
 * Design v.1
   * [Paper Mockup Reflection](https://github.com/rahafrouz/SLIPPS/wiki/Paper-mockups-reflection-14.02.18)
   * [Mockup v1.0](https://github.com/rahafrouz/SLIPPS/wiki/Mockups-v1.0)
@@ -41,3 +39,5 @@
 * Presentations
   * [Intermediate Project Presentation](https://docs.google.com/presentation/d/1-rb64y2tNzRYuX_s_sOlFUgmzcIWqA9unrVq9gd3fDQ/edit?usp=sharing)
   * [Open Testing Day Reflection](https://docs.google.com/presentation/d/1dX2nPZUTlm5QQJCYp-OvQY3XL0Gk9_F42qZ7uCHU2wU/edit?usp=sharing)
+* [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
+  * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
