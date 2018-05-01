@@ -1,4 +1,4 @@
-* [Home](https://github.com/rahafrouz/SLIPPS/wiki)
+* [Report](https://github.com/rahafrouz/SLIPPS/wiki)
 * [Team Members and Roles](https://github.com/rahafrouz/SLIPPS/wiki/Team-Members-and-Roles)
 * [Project Vision](https://github.com/rahafrouz/SLIPPS/wiki/Project-Vision)
 * [Project Stakeholders](https://github.com/rahafrouz/SLIPPS/wiki/Project-Stakeholders)
