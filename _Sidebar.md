@@ -16,8 +16,8 @@
 * [Requirements Specification](https://github.com/rahafrouz/SLIPPS/tree/master/docs/Requirements)
 * [Supporting Documentation](https://github.com/rahafrouz/SLIPPS/tree/master/docs/Requirements)
   * [Terms of Use](https://github.com/rahafrouz/SLIPPS/wiki/Terms-of-Use)
-  * [Pre-downloading Questionnaire](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Requirements/Pre-downloading%20Questionnaire.docx)
-  * [Content samples](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Requirements/Learning%20(events)%20examples.docx)
+  * [Pre-downloading Questionnaire](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Requirements/Pre-downloading%20Questionnaire.pdf)
+  * [Content samples](https://github.com/rahafrouz/SLIPPS/blob/master/docs/Requirements/Learning%20(events)%20examples.pdf)
   * [About Page](https://github.com/rahafrouz/SLIPPS/wiki/About-Page)
 * Project Timeline
   * [Architecture Timeline](https://github.com/rahafrouz/SLIPPS/wiki/project-timeline)
