@@ -39,5 +39,6 @@
 * Presentations
   * [Intermediate Project Presentation](https://docs.google.com/presentation/d/1-rb64y2tNzRYuX_s_sOlFUgmzcIWqA9unrVq9gd3fDQ/edit?usp=sharing)
   * [Open Testing Day Reflection](https://docs.google.com/presentation/d/1dX2nPZUTlm5QQJCYp-OvQY3XL0Gk9_F42qZ7uCHU2wU/edit?usp=sharing)
+  * [Final Presentation](https://docs.google.com/presentation/d/1h3sc-IRMz8gUi37hX5TjHFhdJDWvgNE7FOO4eKoGpFs/edit?usp=sharing)
 * [Tool guidelines](https://github.com/rahafrouz/SLIPPS/wiki/Tool-guidelines)
   * [How to use Toggl to track your working time](https://github.com/rahafrouz/SLIPPS/wiki/How-to-use-Toggl-to-track-your-working-time)
